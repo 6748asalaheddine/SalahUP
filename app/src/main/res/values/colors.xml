@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FF070B12</color>
+    <color name="background_top">#FF0E1725</color>
+    <color name="surface">#FF111827</color>
+    <color name="surface_elevated">#FF182235</color>
+    <color name="surface_soft">#FF0D1420</color>
+    <color name="stroke">#FF26344C</color>
+
+    <color name="text_primary">#FFF4F7FF</color>
+    <color name="text_secondary">#FF9AA9C4</color>
+    <color name="text_muted">#FF6F7F9B</color>
+
+    <color name="accent">#FF7C9BFF</color>
+    <color name="accent_deep">#FF3D63D9</color>
+    <color name="on_accent">#FF081022</color>
+    <color name="mint">#FF4DE1C1</color>
+    <color name="warm">#FFFFC978</color>
+    <color name="danger">#FFFF6B6B</color>
+    <color name="online">#FF4DE1C1</color>
+    <color name="ripple">#33FFFFFF</color>
+    <color name="accent_soft">#267C9BFF</color>
+    <color name="danger_soft">#26FF6B6B</color>
+
+    <color name="bubble_out_start">#FF3D63D9</color>
+    <color name="bubble_out_end">#FF6D8CFF</color>
+    <color name="bubble_in">#FF182235</color>
+    <color name="bubble_in_stroke">#FF283750</color>
+</resources>
